@@ -1,7 +1,6 @@
-### 1. elasticsearch-sql**最多只支持2层的nested类型嵌套**,但是支持多个nested字段
-为了表征nested path这个属性,采用 $ 符号指明 <br/>
-nested path必须以 $ 在为nested类型的属性之前结尾（非常重要）<br/>
-🐖：一个嵌套表达式最多包含2个$符号<br/>
+### 1. elasticsql理论上支持无限嵌套nested查询（虽然不推荐太大的嵌套层数）
+语法：
+> [nestedPath,expression]
 
 比如mapping为
 ```json
@@ -38,5 +37,5 @@ nested path必须以 $ 在为nested类型的属性之前结尾（非常重要）
 ```
 nested的sql示例
 ```sql
-select * from apple where [buyers,buyers.buyerName='小明' and buyers.family.son='小小明'];
+select * from apple where [buyers,buyers.buyerName='小明' and [buyers.family,buyers.family.son='小小明']];
 ```
