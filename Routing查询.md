@@ -4,4 +4,4 @@ select * from apple order by lastModified routing by 'fdsfdsfdf','hsdjkdsd' limi
 ```
 
 ### 2. routing by railroad diagram
-![routingBy](https://github.com/iamazy/elasticsql/blob/master/data/images/routingClause.svg)
+![routingBy](https://github.com/iamazy/elasticsql/blob/master/data/images/railroad/routing.png)
