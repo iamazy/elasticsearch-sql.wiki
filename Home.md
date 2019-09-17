@@ -19,5 +19,5 @@ SELECT [MIN(field),MAX(field),SUM(field),AVG(field)] from [index.type] WHERE [bo
 2、 聚合请求SQL
 
 * SELECT/FROM/WHERE 项同上
-* GROUP BY项，目前尚不支持
+* GROUP BY项 
 * AGGREGATE BY项，后面跟`elasticsearch`中的聚类条件
