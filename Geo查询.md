@@ -11,4 +11,7 @@ select * from student where location.coordinate=[40,30] and distance='100km'  --
 select * from student where location.coordinate shaped as envelope within [[10,10],[20,20]]
 select * from student where location.coordinate shaped as multilinestring contains [[[10,10],[20,20]],[[11,11],[21,21]]]
 select * from student where location.coordinate shaped as multipolygon disjoint [[[[10,10],[20,20],[11,11],[21,21]]],[[[10,10],[20,20],[11,11],[21,21]]]]
+
+--geo_shape query by geojson
+select * from student where location.coordinate shaped disjoint `{"coordinates": [[-155.52, 19.61], [-156.22, 20.74], [-157.97, 21.46]], "type": "MultiPoint"}`
 ```
