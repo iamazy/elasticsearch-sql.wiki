@@ -7,11 +7,11 @@ select * from student where location.coordinate in [[30.132,50],[40,60],[50,212]
 select * from student where location.coordinate=[40,30] and distance='100km'  --geo_distance
 
 --geo_shape
--- 语法: where [field] shaped as [shape] [relation] [coordinates]
-select * from student where location.coordinate shaped as envelope within [[10,10],[20,20]]
-select * from student where location.coordinate shaped as multilinestring contains [[[10,10],[20,20]],[[11,11],[21,21]]]
-select * from student where location.coordinate shaped as multipolygon disjoint [[[[10,10],[20,20],[11,11],[21,21]]],[[[10,10],[20,20],[11,11],[21,21]]]]
+-- 语法: where [field] [relation] [coordinates] shaped as [shape]
+select * from student where location.coordinate within [[10,10],[20,20]] shaped as envelope
+select * from student where location.coordinate contains [[[10,10],[20,20]],[[11,11],[21,21]]] shaped as multilinestring
+select * from student where location.coordinate disjoint [[[[10,10],[20,20],[11,11],[21,21]]],[[[10,10],[20,20],[11,11],[21,21]]]] shaped as multipolygon
 
 --geo_shape query by geojson
-select * from student where location.coordinate shaped disjoint `{"coordinates": [[-155.52, 19.61], [-156.22, 20.74], [-157.97, 21.46]], "type": "MultiPoint"}`
+select * from student where location.coordinate disjoint `{"coordinates": [[-155.52, 19.61], [-156.22, 20.74], [-157.97, 21.46]], "type": "MultiPoint"}`
 ```
