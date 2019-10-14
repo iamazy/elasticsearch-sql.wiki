@@ -1,4 +1,11 @@
-### 目前支持的Geo查询`geo_bounding_box`,`geo_distance`,`geo_polygon`,`geo_shape`,`geojson_shape`
+### 目前支持的Geo查询
+```
+geo_bounding_box
+geo_distance
+geo_polygon
+geo_shape
+geojson_shape
+```
 
 ### 示例
 ```sql
