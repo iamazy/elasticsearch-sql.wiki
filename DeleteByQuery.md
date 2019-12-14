@@ -1,4 +1,4 @@
-### 1. elasticsearch中的delete_by_query
+### Delete(Delete By Query)
 ```sql
 delete from students identify by '1234'; -- delete
 # 不指定limit，默认删除条数为15条
