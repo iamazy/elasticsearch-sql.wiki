@@ -11,7 +11,7 @@ static final String DB_URL = "jdbc:es://localhost:9200/index_demo1?useSSL=true&m
 ##### 1. `useSSL`表示是否使用`https`协议,默认为**false**,`mode`表示集群模式,`single`是**单节点**,`cluster`是`集群多节点`,`cross_cluster`表示`跨集群`,目前暂不支持
 
 ##### 2. 如果有多个ip:port,可以用逗号【,】隔开，如果有多个索引，也可以用【,】隔开,如
-```
+```java
 static final String DB_URL = "jdbc:es://localhost:9200,localhost:9201/index_demo1,index_demo2?useSSL=true&mode=single";
 ```
 **🐖**：查询语句中的表名必须包含在**连接字符串**索引列表之中
