@@ -169,7 +169,7 @@ public static void insert2(){
 
 #### 5. Scroll方式导数据
 > Scroll方式必须指定 **ResultSet.TYPE_SCROLL_INSENSITIVE**,**ResultSet.CONCUR_READ_ONLY**
-```
+```java
 public static void scroll(){
         Connection conn = null;
         PreparedStatement ps = null;
